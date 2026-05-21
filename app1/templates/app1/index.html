@@ -1,0 +1,571 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sainath Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+
+  <body>
+    <!-- ===================== NAVBAR ===================== -->
+
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="#">SAINATH TAKSALE</a>
+
+        <button
+          class="navbar-toggler bg-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h4 class="hero-small-title">Hello, I'm</h4>
+
+            <h1 class="hero-title">Sainath Taksale</h1>
+
+            <h2 class="hero-subtitle">Full Stack Django & React Developer</h2>
+
+            <p class="hero-text">
+              I build modern responsive web applications using React.js and
+              Django REST Framework.
+            </p>
+
+            <div class="hero-buttons mt-4">
+              <a href="{% static 'files/qq.pdf' %}" class="btn custom-btn">
+                Download CV
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 text-center">
+            <img src="{% static 'images/sai.jpg' %}" class="profile-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+
+    <section id="about">
+      <div class="container">
+        <div class="section-title">
+          <h2>About Me</h2>
+        </div>
+
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <img src="{% static 'images/about.png' %}" class="about-img" />
+          </div>
+
+          <div class="col-lg-6">
+            <h3 class="about-heading">Full Stack Web Developer</h3>
+
+            <p class="about-text">
+              Hello! <br />
+              &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; I'm Sainath, a passionate
+              Python and Django Developer with a strong interest in web
+              development and modern technologies. I enjoy creating responsive
+              and user-friendly websites with clean and attractive designs. I am
+              continuously learning new skills and improving my coding knowledge
+              through projects and practice. My goal is to become a successful
+              full-stack developer and build impactful digital solutions. I love
+              turning creative ideas into real-world applications.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>My Skills</h2>
+        </div>
+
+        <!-- SKILLS SLIDER -->
+
+        <div class="skills-slider">
+          <div class="skills-track">
+            <!-- React -->
+            <div class="skill-card">
+              <i class="fab fa-react skill-icon react"></i>
+              <h5>React.js</h5>
+            </div>
+
+            <!-- Python -->
+            <div class="skill-card">
+              <i class="fab fa-python skill-icon python"></i>
+              <h5>Python</h5>
+            </div>
+
+            <!-- Django -->
+            <div class="skill-card">
+              <i class="fa-solid fa-server skill-icon django"></i>
+              <h5>Django</h5>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="skill-card">
+              <i class="fab fa-js skill-icon js"></i>
+              <h5>JavaScript</h5>
+            </div>
+
+            <!-- HTML -->
+            <div class="skill-card">
+              <i class="fab fa-html5 skill-icon html"></i>
+              <h5>HTML5</h5>
+            </div>
+
+            <!-- CSS -->
+            <div class="skill-card">
+              <i class="fab fa-css3-alt skill-icon css"></i>
+              <h5>CSS3</h5>
+            </div>
+
+            <!-- Bootstrap -->
+            <div class="skill-card">
+              <i class="fab fa-bootstrap skill-icon bootstrap"></i>
+              <h5>Bootstrap</h5>
+            </div>
+
+            <!-- SQL -->
+            <div class="skill-card">
+              <i class="fa-solid fa-database skill-icon sql"></i>
+              <h5>SQL</h5>
+            </div>
+
+            <!-- DUPLICATE FOR SMOOTH LOOP -->
+
+            <div class="skill-card">
+              <i class="fab fa-react skill-icon react"></i>
+              <h5>React.js</h5>
+            </div>
+
+            <div class="skill-card">
+              <i class="fab fa-python skill-icon python"></i>
+              <h5>Python</h5>
+            </div>
+
+            <div class="skill-card">
+              <i class="fa-solid fa-server skill-icon django"></i>
+              <h5>Django</h5>
+            </div>
+
+            <div class="skill-card">
+              <i class="fab fa-js skill-icon js"></i>
+              <h5>JavaScript</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-title">
+          <h2>Projects</h2>
+        </div>
+
+        <!-- PROJECT SLIDER -->
+
+        <div class="project-slider">
+          <div class="project-track">
+            <!-- Project 1 -->
+
+            <div class="project-card">
+              <img
+                src="{% static 'images/project1.jpg' %}"
+                class="project-img"
+              />
+
+              <div class="project-content">
+                <h3>E-Commerce Website</h3>
+
+                <p>React + Django full stack ecommerce project.</p>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+
+            <div class="project-card">
+              <img
+                src="{% static 'images/project2.jpg' %}"
+                class="project-img"
+              />
+
+              <div class="project-content">
+                <h3>Chat Application</h3>
+
+                <p>Real time chat app using Django Channels.</p>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+
+            <div class="project-card">
+              <img
+                src="{% static 'images/project3.jpg' %}"
+                class="project-img"
+              />
+
+              <div class="project-content">
+                <h3>Task Dashboard</h3>
+
+                <p>Task management system with authentication.</p>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+
+            <div class="project-card">
+              <img
+                src="{% static 'images/project4.jpg' %}"
+                class="project-img"
+              />
+
+              <div class="project-content">
+                <h3>Portfolio Website</h3>
+
+                <p>Modern responsive personal portfolio design.</p>
+              </div>
+            </div>
+
+            <!-- DUPLICATE FOR SMOOTH LOOP -->
+
+            <div class="project-card">
+              <img
+                src="{% static 'images/project1.jpg' %}"
+                class="project-img"
+              />
+
+              <div class="project-content">
+                <h3>E-Commerce Website</h3>
+
+                <p>React + Django full stack ecommerce project.</p>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <img
+                src="{% static 'images/project2.jpg' %}"
+                class="project-img"
+              />
+
+              <div class="project-content">
+                <h3>Chat Application</h3>
+
+                <p>Real time chat app using Django Channels.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <<!--=========================PREMIUM CONTACT SECTION=========================-->
+
+    <section id="contact">
+      <div class="container">
+        <!-- Heading -->
+
+        <div class="section-title">
+          <span>CONTACT</span>
+
+          <h2>Let’s Build Something Amazing</h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- LEFT CONTACT CARD -->
+
+          <div class="col-lg-5">
+            <div class="contact-info-card">
+              <!-- Glow Effects -->
+
+              <div class="glow glow-1"></div>
+              <div class="glow glow-2"></div>
+
+              <!-- Contact Item -->
+
+              <div class="contact-item">
+                <div class="icon-box">
+                  <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="details">
+                  <h5>Full Name</h5>
+
+                  <p>Sainath Madhav Taksale</p>
+                </div>
+              </div>
+
+              <!-- Contact Item -->
+
+              <div class="contact-item">
+                <div class="icon-box">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <div class="details">
+                  <h5>Email Address</h5>
+
+                  <p>sainathtaksale@gmail.com</p>
+                </div>
+              </div>
+
+              <!-- Contact Item -->
+
+              <div class="contact-item">
+                <div class="icon-box">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <div class="details">
+                  <h5>Phone Number</h5>
+
+                  <p>+91 9850054863</p>
+                </div>
+              </div>
+
+              <!-- Contact Item -->
+
+              <div class="contact-item">
+                <div class="icon-box">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div class="details">
+                  <h5>Location</h5>
+
+                  <p>Pune, Maharashtra</p>
+                </div>
+              </div>
+
+              <!-- Social Icons -->
+
+              <div class="social-icons">
+                <a href="https://www.linkedin.com/in/sainath-taksale/">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://github.com/SainathMT">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT FORM CARD -->
+
+          <div class="col-lg-7">
+            <div class="contact-form-card">
+              <!-- Glow -->
+
+              <div class="form-glow"></div>
+
+              <!-- Header -->
+
+              <div class="form-header">
+                <span>SEND MESSAGE</span>
+
+                <h3>Start Your Project</h3>
+
+                <p>Have a project idea? Send me a message.</p>
+              </div>
+
+              <!-- Form -->
+
+              <form
+                action="https://api.web3forms.com/submit"
+                method="POST"
+                id="contactForm"
+              >
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="90368926-7a12-4e8a-b5f9-4258565d8322"
+                />
+
+                <div class="row">
+                  <div class="col-md-6 mb-4">
+                    <div class="input-card">
+                      <input
+                        type="text"
+                        name="name"
+                        class="form-control"
+                        placeholder="Your Name"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 mb-4">
+                    <div class="input-card">
+                      <input
+                        type="email"
+                        name="email"
+                        class="form-control"
+                        placeholder="Your Email"
+                        required
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mb-4">
+                  <div class="input-card">
+                    <input
+                      type="text"
+                      name="subject"
+                      class="form-control"
+                      placeholder="Subject"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="mb-4">
+                  <div class="input-card">
+                    <textarea
+                      rows="7"
+                      name="message"
+                      class="form-control"
+                      placeholder="Write Your Message"
+                      required
+                    ></textarea>
+                  </div>
+                </div>
+
+                <!-- Button -->
+
+                <button type="submit" class="send-btn">
+                  Send Message
+
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Font Awesome -->
+
+    <!-- ===================== FOOTER ===================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-box">
+            <h3 class="footer-name">SAINATH</h3>
+
+            <p class="footer-text">
+              Full Stack Django & React Developer creating futuristic modern
+              websites.
+            </p>
+          </div>
+
+          <div class="footer-box">
+            <h4 class="footer-title">Quick Links</h4>
+
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+
+              <li><a href="#about">About</a></li>
+
+              <li><a href="#skills">Skills</a></li>
+
+              <li><a href="#projects">Projects</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-box">
+            <h4 class="footer-title">Social Links</h4>
+
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/in/sainath-taksale/">
+                <i class="fab fa-linkedin"></i>
+              </a>
+
+              <a href="https://github.com/SainathMT">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          © 2026 Sainath Taksale | All Rights Reserved
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
