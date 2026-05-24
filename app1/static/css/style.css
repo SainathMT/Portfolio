@@ -205,9 +205,8 @@ section{
 .about-img{
     width:90%;
     border-radius:20px;
-    height: 500px;
-    
-    padding:300 px;
+    height: 600px;
+    object-fit:contain;
 }
 
 .about-text{
